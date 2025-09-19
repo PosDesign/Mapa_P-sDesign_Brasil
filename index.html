@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Mapa Pós-Graduação em Design</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <style>
+    #map { height: 700px; width: 100%; }
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    h2 { padding: 10px; background: #f0f0f0; margin: 0; }
+  </style>
+</head>
+<body>
+  <h2>Programas de Pós-Graduação em Design no Brasil</h2>
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script>
+    var map = L.map('map').setView([-15.78, -47.93], 4);
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '© OpenStreetMap'
+    }).addTo(map);
+
+    // ---------------------------
+    // AMAZONAS
+    // ---------------------------
+    L.marker([-3.118, -60.021]).addTo(map)
+      .bindPopup(`<b>Manaus - AM</b><br>
+      <a href="https://www.ppgd.ufam.edu.br/" target="_blank">UFAM - Mestrado Profissional em Design</a>`);
+
+    // ---------------------------
+    // BAHIA
+    // ---------------------------
+    L.marker([-12.9714, -38.5014]).addTo(map)
+       .bindPopup(`<b>Salvador - BA</b><br>
+       <a href="https://ppgdesign.ufba.br/" target="_blank">UFBA - Mestrado Acadêmico em Design</a>`);
+
+    // ---------------------------
+    // MARANHÃO
+    // ---------------------------
+    L.marker([-2.5307, -44.3068]).addTo(map)
+      .bindPopup(`<b>São Luís - MA</b><br>
+      <a href="https://www.ppgdg.ufma.br/" target="_blank">UFMA - Mestrado Acadêmico em Design</a>`);
+
+    // ---------------------------
+    // PERNAMBUCO
+    // ---------------------------
+    L.marker([-8.0476, -34.8770]).addTo(map)
+      .bindPopup(`<b>Recife - PE</b><br>
+      <a href="https://www.cesar.school/mestrado-profissional/design-mpd/" target="_blank">CESAR-PE - Mestrado Profissional em Design</a><br>
+      <a href="https://www.ufpe.br/ppgdesign" target="_blank">UFPE - Mestrado e Doutorado Acadêmico em Design</a><br>
+      <a href="https://www.ufpe.br/ppergo" target="_blank">UFPE - Mestrado Profissional em Ergonomia</a>`);
+
+    // ---------------------------
+    // PARAÍBA
+    // ---------------------------
+    L.marker([-7.2150, -35.9086]).addTo(map)
+      .bindPopup(`<b>Campina Grande - PB</b><br>
+      <a href="https://www.ppgdesign.ufcg.edu.br/" target="_blank">UFCG - Mestrado Acadêmico em Design</a>`);
+
+    // ---------------------------
+    // CEARÁ
+    // ---------------------------
+    L.marker([-3.7319, -38.5267]).addTo(map)
+      .bindPopup(`<b>Fortaleza - CE</b><br>
+      <a href="https://ppgaud.ufc.br/pt/" target="_blank">UFC - Mestrado e Doutorado Acadêmico em Design</a>`);
+
+    // ---------------------------
+    // MINAS GERAIS
+    // ---------------------------
+    L.marker([-19.917, -43.934]).addTo(map)
+      .bindPopup(`<b>Belo Horizonte - MG</b><br>
+      <a href="https://mestrados.uemg.br/ppgd/" target="_blank">UEMG - Mestrado e Doutorado Acadêmico em Design</a>`);
+
+    // ---------------------------
+    // SÃO PAULO
+    // ---------------------------
+    L.marker([-22.7320, -45.1240]).addTo(map)
+      .bindPopup(`<b>Lorena - SP</b><br>
+      <a href="https://unifatea.edu.br/mestrado/" target="_blank">UNIFATEA - Mestrado Profissional em Design</a>`);
+
+    L.marker([-22.3145, -49.0600]).addTo(map)
+      .bindPopup(`<b>Bauru - SP</b><br>
+      <a href="#" target="_blank">UNESP-Bauru - Mestrado e Doutorado Acadêmico em Design</a>`);
+
+    L.marker([-23.5505, -46.6333]).addTo(map)
+      .bindPopup(`<b>São Paulo - SP</b><br>
+      <a href="https://www.faac.unesp.br/#!/pos-graduacao/mestrado-e-doutorado/design/sobre-o-programa/apresentacao/" target="_blank">USP - Mestrado e Doutorado Acadêmico em Design</a><br>
+      <a href="https://ppgdesign.com.br/" target="_blank">UAM - Mestrado e Doutorado Acadêmico em Design</a>`);
+
+    // ---------------------------
+    // RIO DE JANEIRO
+    // ---------------------------
+    L.marker([-22.9068, -43.1729]).addTo(map)
+      .bindPopup(`<b>Rio de Janeiro - RJ</b><br>
+      <a href="https://dad.puc-rio.br/pos-graduacao/sobre/" target="_blank">PUC-Rio - Mestrado e Doutorado Acadêmico em Design</a><br>
+      <a href="https://www.esdi.uerj.br/ppdesdi/home" target="_blank">UERJ - Mestrado e Doutorado Acadêmico em Design</a><br>
+      <a href="https://ppgd.eba.ufrj.br/" target="_blank">UFRJ - Mestrado e Doutorado Acadêmico em Design</a>`);
+     
+    L.marker([-22.8832, -43.1034]).addTo(map)
+      .bindPopup(`<b>Niterói - RJ</b><br>
+      <a href="https://posdesign.uff.br/" target="_blank">UFF - Mestrado Acadêmico em Design</a>`);
+
+    // ---------------------------
+    // SANTA CATARINA
+    // ---------------------------
+    L.marker([-27.600, -48.520]).addTo(map)
+      .bindPopup(`<b>Florianópolis - SC</b><br>
+      <a href="https://posdesign.ufsc.br/" target="_blank">UFSC - Mestrado e Doutorado Acadêmico em Design</a><br>
+      <a href="https://www.udesc.br/ceart/ppgdesign" target="_blank">UDESC - Mestrado e Doutorado Acadêmico em Design</a><br>
+      <a href="https://www.udesc.br/ceart/ppgmoda" target="_blank">UDESC - Mestrado Profissional em Design de Vestuário e Moda</a>`);
+
+    L.marker([-26.304, -48.846]).addTo(map)
+      .bindPopup(`<b>Joinville - SC</b><br>
+      <a href="https://www.univille.edu.br/pt-BR/a-univille/proreitorias/prppg/setores/area-pos-graduacao/mestradosdoutorado/mestradodesign/index/601210" target="_blank">UNIVILLE - Mestrado e Doutorado Profissional em Design</a>`);
+
+    // ---------------------------
+    // RIO GRANDE DO SUL
+    // ---------------------------
+    L.marker([-29.7547, -51.1500]).addTo(map)
+      .bindPopup(`<b>São Leopoldo - RS</b><br>
+      <a href="https://www.unisinos.br/pos/mestrado-e-doutorado/design" target="_blank">UNISINOS - Mestrado e Doutorado Acadêmico em Design</a>`);
+
+    L.marker([-30.0346, -51.2177]).addTo(map)
+      .bindPopup(`<b>Porto Alegre - RS</b><br>
+      <a href="https://www.ufrgs.br/pgdesign/" target="_blank">UFRGS - Mestrado e Doutorado Acadêmico em Design</a>`);
+
+    // ---------------------------
+    // PARANÁ
+    // ---------------------------
+    L.marker([-25.429, -49.267]).addTo(map)
+      .bindPopup(`<b>Curitiba - PR</b><br>
+      <a href="https://www.prppg.ufpr.br/site/ppgdesign/pb/" target="_blank">UFPR - Mestrado e Doutorado Acadêmico em Design</a>`);
+
+    // ---------------------------
+    // BRASÍLIA
+    // ---------------------------
+    L.marker([-15.7939, -47.8828]).addTo(map)
+  .bindPopup(`<b>Brasília - DF</b><br>
+  <a href="https://ppgdesign.unb.br/" target="_blank">UnB - Mestrado e Doutorado Acadêmico em Design</a><br>
+  <a href="https://www.gov.br/capes/pt-br" target="_blank">CAPES</a>`);
+
+
+  </script>
+</body>
+</html>
